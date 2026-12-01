@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly.express
+plotly.graph_objects
+streamlit_autorefresh
+win32com.client
+pythoncom
+time
+sqlite3
