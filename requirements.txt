@@ -1,9 +1,6 @@
 streamlit
 pandas
-plotly.express
-plotly.graph_objects
+plotly
 streamlit_autorefresh
-win32com.client
+pywin32
 pythoncom
-time
-sqlite3
