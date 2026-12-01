@@ -3,8 +3,8 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 from streamlit_autorefresh import st_autorefresh
-import win32com.client as win32
-import pythoncom
+#import win32com.client as win32
+#import pythoncom
 import time
 import sqlite3
 
@@ -45,18 +45,18 @@ End_email = ";".join(dfEmail['ENDEMAIL'].astype(str))
 ### *** ENVIO DE ALERTA *** ###
 ###############################
 
-if temp_atual_pt01 >= 20:
-    try:
-        pythoncom.CoInitialize()
-        outlook = win32.Dispatch("Outlook.Application")
-        mail = outlook.CreateItem(0)
-        mail.To = End_email
-        mail.Subject = "Temperatura Estireno alta"
-        mail.Body = f"A temperatura liquida do estireno está em {temp_atual_pt01} ºC e a da superficie do tanque esta em {temp_atual_pt03} ºC"
-        mail.Send()
+#if temp_atual_pt01 >= 20:
+#    try:
+#        pythoncom.CoInitialize()
+#        outlook = win32.Dispatch("Outlook.Application")
+#        mail = outlook.CreateItem(0)
+#        mail.To = End_email
+#        mail.Subject = "Temperatura Estireno alta"
+#        mail.Body = f"A temperatura liquida do estireno está em {temp_atual_pt01} ºC e a da superficie do tanque esta em {temp_atual_pt03} ºC"
+#        mail.Send()
                    
-    finally:
-        pythoncom.CoUninitialize()
+#    finally:
+#        pythoncom.CoUninitialize()
 
 # Função gráfico gauge
 def grafico_gauge(valor, titulo):
